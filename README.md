@@ -3,6 +3,7 @@ A structured SQL project (Crime_India.sql) focused on ingesting, cleaning, joini
 
 
 DATA SOURCE: NCRB Dataset available in Kaggle
+https://www.kaggle.com/datasets/arjunsinghgangwar/ncrb-crime-20172022-with-25-crime-categories
 
 Table of Contents 
 Project Overview 
